@@ -13,7 +13,7 @@ public class CalculatorGui {
         Color bg = new Color(18, 18, 18);
         Color panelBg = new Color(28, 28, 28);
         Color btnColor = new Color(50, 50, 50);
-        Color opColor = new Color(255, 140, 0); // laranja
+        Color opColor = new Color(255, 140, 0);
         Color textColor = Color.WHITE;
 
         frame.getContentPane().setBackground(bg);
